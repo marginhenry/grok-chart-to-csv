@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.streamlit/
+.env
+*.log
+.vscode/
+.idea/
+__pycache__/
